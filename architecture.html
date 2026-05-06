@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>系统架构 | 绿智分类科技</title>
+  <meta name="description" content="SmartBin 系统架构页，展示 STM32F411、Artix-7 A35T、L610 与安卓上位机协同组成的工程化系统。">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"></span>
+          <span class="brand-text"><strong>绿智分类科技</strong><span>SmartBin 社区智能垃圾分类系统</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+        <nav class="site-nav" data-nav>
+          <a href="index.html">首页</a>
+          <a href="solution.html">解决方案</a>
+          <a class="active" href="architecture.html">系统架构</a>
+          <a href="platform.html">数据平台</a>
+          <a href="contact.html">联系我们</a>
+          <a class="nav-cta" href="contact.html">预约演示</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container hero-strip">
+          <div class="glass-card reveal">
+            <span class="eyebrow">Architecture</span>
+            <h1>嵌入式、FPGA、通信与上位机协同的系统结构</h1>
+            <p class="lead">系统架构页重点展示工程完整性。SmartBin 以 STM32F411 为主控中心，Xilinx Artix-7 A35T 参与辅助并行处理与控制协同，L610 负责联网通信，安卓上位机承担可视化管理，形成较完整的嵌入式系统链路。</p>
+            <div class="info-ribbon">
+              <span class="pill">STM32F411 主控调度</span>
+              <span class="pill">Artix-7 A35T 协同逻辑</span>
+              <span class="pill">L610 IoT 通信</span>
+              <span class="pill">Android 上位机</span>
+            </div>
+          </div>
+          <div class="glass-card reveal">
+            <img src="assets/images/architecture-diagram.svg" alt="SmartBin 系统架构图插画">
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-layout">
+          <article class="panel reveal">
+            <div class="section-tag">总体架构</div>
+            <h2>系统总体架构图说明</h2>
+            <p class="muted">前端感知与投放执行位于设备侧，主控完成状态机与外围接口管理，FPGA 负责辅助并行逻辑处理，通信模块连接上层管理端，最终在安卓上位机内汇聚为可展示的数据界面。</p>
+            <ul class="bullet-list">
+              <li>设备层：感知、识别、机构执行、状态采集。</li>
+              <li>控制层：STM32F411 统一调度，FPGA 协同处理。</li>
+              <li>通信层：L610 完成数据上传与远程联接。</li>
+              <li>展示层：安卓上位机完成管理与数据查看。</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <div class="section-tag">硬件组成</div>
+            <h2>关键模块职责</h2>
+            <ul class="spec-list">
+              <li><strong>STM32F411</strong>负责主流程控制、外设接口管理、逻辑调度与投放控制。</li>
+              <li><strong>Xilinx Artix-7 A35T</strong>参与辅助并行处理、时序协同与部分硬件逻辑扩展表达。</li>
+              <li><strong>L610</strong>承担设备在线接入、状态回传与联网演示通道。</li>
+              <li><strong>安卓上位机</strong>负责显示统计数据、设备状态、投放记录与告警信息。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-2">
+          <article class="panel reveal">
+            <div class="section-tag">数据流</div>
+            <h2>数据流与控制流</h2>
+            <ul class="timeline">
+              <li><strong>输入阶段</strong>感知模块采集前端信息并提取颜色特征。</li>
+              <li><strong>判定阶段</strong>主控接收识别结果，结合逻辑策略形成投放指令。</li>
+              <li><strong>执行阶段</strong>控制机构动作，FPGA 参与协同与并行辅助处理。</li>
+              <li><strong>上传阶段</strong>设备状态、投放记录与异常信息通过 L610 上报。</li>
+              <li><strong>展示阶段</strong>安卓终端和网页看板用于查看与答辩演示。</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <div class="section-tag">工作拆解</div>
+            <h2>工作流程拆解</h2>
+            <ul class="timeline">
+              <li><strong>待机监听</strong>终端等待投放动作并维持联网状态。</li>
+              <li><strong>识别触发</strong>进入颜色特征识别演示流程。</li>
+              <li><strong>分类投放</strong>执行指定机构动作并记录结果。</li>
+              <li><strong>状态回传</strong>上报在线状态、成功率和异常信息。</li>
+              <li><strong>管理查看</strong>终端侧查看统计、记录与告警。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-tag">技术亮点</div>
+              <h2>适合作业答辩表达的技术亮点总结</h2>
+            </div>
+            <p>本页避免论文式堆砌，而是以工程系统角度强调模块职责、协同关系和完整链路。</p>
+          </div>
+          <div class="grid-3">
+            <article class="story-card reveal">
+              <h3>多器件协同</h3>
+              <p class="muted">体现 MCU、FPGA、IoT 模块和安卓终端协同设计，不局限于单片机单点功能。</p>
+            </article>
+            <article class="story-card reveal">
+              <h3>控制与管理并重</h3>
+              <p class="muted">既展示设备控制流程，也展示联网与数据管理逻辑，答辩表达更完整。</p>
+            </article>
+            <article class="story-card reveal">
+              <h3>可演示性强</h3>
+              <p class="muted">架构、流程、看板和联系页可形成一条完整演示主线，便于老师理解系统价值。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-card">
+          <div>
+            <h3>系统架构页用于回答“你们的技术是如何组织起来的”</h3>
+            <p>适合配合原理框图、模块职责说明与现场讲解共同使用。</p>
+          </div>
+          <div>
+            <div class="footer-links">
+              <a href="platform.html">查看数据平台</a>
+              <a href="contact.html">联系合作</a>
+            </div>
+            <p>© 2026 绿智分类科技</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

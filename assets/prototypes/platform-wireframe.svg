@@ -1,0 +1,18 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F6F8F7"/>
+  <rect x="40" y="24" width="1200" height="72" rx="12" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="68" fill="#29473F" font-size="24" font-family="Arial">数据平台页原型图</text>
+  <rect x="40" y="118" width="1200" height="104" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="156" fill="#29473F" font-size="20" font-family="Arial">页面标题 / 平台说明</text>
+  <rect x="40" y="246" width="282" height="100" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="346" y="246" width="282" height="100" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="652" y="246" width="282" height="100" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="958" y="246" width="282" height="100" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="70" y="302" fill="#29473F" font-size="18" font-family="Arial">统计卡片</text>
+  <rect x="40" y="370" width="700" height="250" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="764" y="370" width="476" height="118" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="764" y="502" width="476" height="118" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="410" fill="#29473F" font-size="18" font-family="Arial">设备状态列表 / 投放记录表</text>
+  <text x="790" y="410" fill="#29473F" font-size="18" font-family="Arial">分类占比可视化</text>
+  <text x="790" y="542" fill="#29473F" font-size="18" font-family="Arial">告警信息 / 试点效果</text>
+</svg>

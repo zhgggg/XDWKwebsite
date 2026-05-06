@@ -1,0 +1,17 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F8FBF9"/>
+  <text x="50" y="70" fill="#17362E" font-size="30" font-family="Arial" font-weight="700">合作咨询流程图</text>
+  <rect x="70" y="286" width="180" height="82" rx="18" fill="#2EA66F"/><text x="108" y="336" fill="white" font-size="24" font-family="Arial">进入联系页</text>
+  <rect x="320" y="286" width="180" height="82" rx="18" fill="#0E8C8F"/><text x="356" y="336" fill="white" font-size="24" font-family="Arial">填写表单</text>
+  <rect x="570" y="286" width="180" height="82" rx="18" fill="#153930"/><text x="606" y="336" fill="white" font-size="24" font-family="Arial">点击提交</text>
+  <rect x="820" y="250" width="180" height="82" rx="18" fill="#FFFFFF" stroke="#D7A950" stroke-width="3"/><text x="854" y="300" fill="#8B5B00" font-size="24" font-family="Arial">表单校验</text>
+  <rect x="820" y="362" width="180" height="82" rx="18" fill="#EAF7F0" stroke="#2EA66F" stroke-width="3"/><text x="854" y="412" fill="#1C7C59" font-size="24" font-family="Arial">成功提示</text>
+  <rect x="1070" y="286" width="160" height="82" rx="18" fill="#5A8E7A"/><text x="1098" y="336" fill="white" font-size="24" font-family="Arial">继续浏览</text>
+  <path d="M250 327H320" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M500 327H570" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M750 327H820" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M910 332V362" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1000 403H1070" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <text x="846" y="226" fill="#8B5B00" font-size="18" font-family="Arial">若信息不完整，前端提示补充</text>
+  <text x="838" y="470" fill="#1C7C59" font-size="18" font-family="Arial">成功后可返回首页或继续浏览</text>
+</svg>

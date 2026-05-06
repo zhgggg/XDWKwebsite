@@ -1,0 +1,17 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F6F8F7"/>
+  <rect x="40" y="24" width="1200" height="72" rx="12" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="68" fill="#29473F" font-size="24" font-family="Arial">解决方案页原型图</text>
+  <rect x="40" y="118" width="1200" height="136" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="156" fill="#29473F" font-size="20" font-family="Arial">页面标题 / 方案总述 / 场景标签</text>
+  <rect x="40" y="276" width="386" height="160" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="447" y="276" width="386" height="160" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="854" y="276" width="386" height="160" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="78" y="318" fill="#29473F" font-size="18" font-family="Arial">痛点</text>
+  <text x="485" y="318" fill="#29473F" font-size="18" font-family="Arial">方案</text>
+  <text x="892" y="318" fill="#29473F" font-size="18" font-family="Arial">价值</text>
+  <rect x="40" y="458" width="590" height="176" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <rect x="650" y="458" width="590" height="176" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="500" fill="#29473F" font-size="18" font-family="Arial">设备功能说明 / 投放流程</text>
+  <text x="676" y="500" fill="#29473F" font-size="18" font-family="Arial">安卓管理 / 适用场景 / 合作模式</text>
+</svg>

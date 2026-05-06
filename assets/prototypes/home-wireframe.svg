@@ -1,0 +1,15 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F6F8F7"/>
+  <rect x="40" y="24" width="1200" height="72" rx="12" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="68" fill="#29473F" font-size="24" font-family="Arial">首页原型图</text>
+  <rect x="40" y="118" width="1200" height="180" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="154" fill="#29473F" font-size="22" font-family="Arial">首屏横幅：标题、简介、按钮、主视觉</text>
+  <rect x="40" y="320" width="580" height="150" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="62" y="356" fill="#29473F" font-size="20" font-family="Arial">项目简介 / 核心功能</text>
+  <rect x="660" y="320" width="580" height="150" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="682" y="356" fill="#29473F" font-size="20" font-family="Arial">系统组成概览</text>
+  <rect x="40" y="492" width="1200" height="128" rx="16" fill="#FFFFFF" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="528" fill="#29473F" font-size="20" font-family="Arial">社区应用价值 / 典型工作流程概览</text>
+  <rect x="40" y="640" width="1200" height="48" rx="12" fill="#E9EFEC" stroke="#A7B9B2" stroke-width="2"/>
+  <text x="66" y="670" fill="#526862" font-size="18" font-family="Arial">页脚：公司信息、导航、版权</text>
+</svg>

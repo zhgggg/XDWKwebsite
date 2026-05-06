@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数据平台 | 绿智分类科技</title>
+  <meta name="description" content="SmartBin 数据平台演示页，展示在线设备、投放次数、分类成功率、告警信息与试点效果。">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"></span>
+          <span class="brand-text"><strong>绿智分类科技</strong><span>SmartBin 社区智能垃圾分类系统</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+        <nav class="site-nav" data-nav>
+          <a href="index.html">首页</a>
+          <a href="solution.html">解决方案</a>
+          <a href="architecture.html">系统架构</a>
+          <a class="active" href="platform.html">数据平台</a>
+          <a href="contact.html">联系我们</a>
+          <a class="nav-cta" href="contact.html">预约演示</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container hero-strip">
+          <div class="glass-card reveal">
+            <span class="eyebrow">Dashboard</span>
+            <h1>演示型数据平台，强化系统的运营与管理表达</h1>
+            <p class="lead">本页采用静态模拟数据构建可视化看板，用于呈现设备在线状态、投放记录、分类效果与异常告警。虽然无需真实后端，但能在课程展示中模拟出平台化能力。</p>
+            <div class="info-ribbon">
+              <span class="pill">在线设备数</span>
+              <span class="pill">投放次数</span>
+              <span class="pill">分类成功率</span>
+              <span class="pill">告警记录</span>
+            </div>
+          </div>
+          <div class="glass-card reveal">
+            <img src="assets/images/dashboard-preview.svg" alt="SmartBin 数据平台预览插画">
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container stats-board">
+          <article class="metric reveal">
+            <span class="muted">在线设备数</span>
+            <strong>18</strong>
+            <span class="muted">社区与校园示范点</span>
+          </article>
+          <article class="metric reveal">
+            <span class="muted">今日投放次数</span>
+            <strong>426</strong>
+            <span class="muted">较昨日 +11.2%</span>
+          </article>
+          <article class="metric reveal">
+            <span class="muted">分类成功率</span>
+            <strong>96.4%</strong>
+            <span class="muted">识别演示稳定</span>
+          </article>
+          <article class="metric reveal">
+            <span class="muted">告警次数</span>
+            <strong>7</strong>
+            <span class="muted">含满载与通信异常</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-2">
+          <article class="panel reveal">
+            <div class="section-tag">设备状态</div>
+            <h2>设备状态列表</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>设备编号</th><th>站点</th><th>状态</th><th>最近上报</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>SB-CQ-01</td><td>和悦社区北门</td><td><span class="status status-online">在线</span></td><td>18:26</td></tr>
+                  <tr><td>SB-CQ-02</td><td>和悦社区东广场</td><td><span class="status status-warn">满载预警</span></td><td>18:22</td></tr>
+                  <tr><td>SB-CQ-07</td><td>青林校园食堂</td><td><span class="status status-online">在线</span></td><td>18:20</td></tr>
+                  <tr><td>SB-CQ-09</td><td>科创园 A 区</td><td><span class="status status-danger">通信异常</span></td><td>17:58</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel reveal">
+            <div class="section-tag">分类占比</div>
+            <h2>投放类别可视化</h2>
+            <div class="bar-group">
+              <div class="bar-item">
+                <strong><span>可回收物</span><span>38%</span></strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 38%;"></div></div>
+              </div>
+              <div class="bar-item">
+                <strong><span>厨余垃圾</span><span>29%</span></strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 29%;"></div></div>
+              </div>
+              <div class="bar-item">
+                <strong><span>其他垃圾</span><span>21%</span></strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 21%;"></div></div>
+              </div>
+              <div class="bar-item">
+                <strong><span>有害垃圾</span><span>12%</span></strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 12%;"></div></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-2">
+          <article class="panel reveal">
+            <div class="section-tag">投放记录</div>
+            <h2>最新投放记录表</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>时间</th><th>设备</th><th>识别类别</th><th>结果</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>18:24</td><td>SB-CQ-01</td><td>可回收物</td><td>投放成功</td></tr>
+                  <tr><td>18:18</td><td>SB-CQ-02</td><td>厨余垃圾</td><td>投放成功</td></tr>
+                  <tr><td>18:07</td><td>SB-CQ-07</td><td>其他垃圾</td><td>识别完成</td></tr>
+                  <tr><td>17:56</td><td>SB-CQ-09</td><td>可回收物</td><td>上报失败</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel reveal">
+            <div class="section-tag">告警信息</div>
+            <h2>平台告警摘要</h2>
+            <div class="alert-stack">
+              <div class="alert-card">
+                <strong>满载提醒</strong>
+                设备 SB-CQ-02 当前容量超过阈值，建议安排清运。
+              </div>
+              <div class="alert-card">
+                <strong>通信异常</strong>
+                设备 SB-CQ-09 已超过 20 分钟未上报，需检查 L610 网络状态。
+              </div>
+              <div class="alert-card">
+                <strong>投放异常</strong>
+                个别投放动作存在识别完成但回传延迟情况，建议现场复核。
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid-3">
+          <article class="story-card reveal">
+            <h3>社区试点效果</h3>
+            <p class="muted">在物业展示中，平台页可同步展示终端数量、日投放量与异常响应能力。</p>
+          </article>
+          <article class="story-card reveal">
+            <h3>校园示范效果</h3>
+            <p class="muted">适合展示课程项目的工程完整度，让设备侧成果在平台侧得到延伸说明。</p>
+          </article>
+          <article class="story-card reveal">
+            <h3>合作演示效果</h3>
+            <p class="muted">便于向潜在合作方呈现“设备可接入、数据可查看、状态可运营”的整体印象。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-card">
+          <div>
+            <h3>数据平台页用于回答“系统上线后能看到什么”</h3>
+            <p>静态数据足以支撑课程答辩中的平台演示，不需要真实后端即可呈现完整效果。</p>
+          </div>
+          <div>
+            <div class="footer-links">
+              <a href="architecture.html">回看系统架构</a>
+              <a href="contact.html">预约演示</a>
+            </div>
+            <p>© 2026 绿智分类科技</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

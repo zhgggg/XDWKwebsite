@@ -1,0 +1,13 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#F8FBF9"/>
+  <text x="50" y="70" fill="#17362E" font-size="30" font-family="Arial" font-weight="700">用户了解产品流程图</text>
+  <rect x="70" y="280" width="180" height="82" rx="18" fill="#2EA66F"/><text x="123" y="330" fill="white" font-size="24" font-family="Arial">进入首页</text>
+  <rect x="300" y="280" width="220" height="82" rx="18" fill="#0E8C8F"/><text x="338" y="330" fill="white" font-size="24" font-family="Arial">查看核心功能</text>
+  <rect x="570" y="280" width="220" height="82" rx="18" fill="#153930"/><text x="606" y="330" fill="white" font-size="24" font-family="Arial">进入解决方案页</text>
+  <rect x="840" y="280" width="220" height="82" rx="18" fill="#2F7E68"/><text x="876" y="330" fill="white" font-size="24" font-family="Arial">进入系统架构页</text>
+  <rect x="1110" y="280" width="120" height="82" rx="18" fill="#5A8E7A"/><text x="1132" y="330" fill="white" font-size="24" font-family="Arial">联系页</text>
+  <path d="M250 321H300" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M520 321H570" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M790 321H840" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1060 321H1110" stroke="#7EBFA1" stroke-width="8" stroke-linecap="round"/>
+</svg>

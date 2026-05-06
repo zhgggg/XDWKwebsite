@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>绿智分类科技 | SmartBin 社区智能垃圾分类系统</title>
+  <meta name="description" content="绿智分类科技面向社区、校园与园区提供 SmartBin 社区智能垃圾分类系统，覆盖智能硬件终端、联网监测、数据管理与安卓上位机。">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="绿智分类科技首页">
+          <span class="brand-mark"></span>
+          <span class="brand-text">
+            <strong>绿智分类科技</strong>
+            <span>SmartBin 社区智能垃圾分类系统</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" data-nav>
+          <a class="active" href="index.html">首页</a>
+          <a href="solution.html">解决方案</a>
+          <a href="architecture.html">系统架构</a>
+          <a href="platform.html">数据平台</a>
+          <a href="contact.html">联系我们</a>
+          <a class="nav-cta" href="contact.html">预约演示</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">社区场景智能分类解决方案</span>
+            <h1>让垃圾分类终端具备识别、协同与联网运营能力</h1>
+            <p class="lead">绿智分类科技围绕社区垃圾分类场景，打造 SmartBin 社区智能垃圾分类系统。方案以 STM32F411 为主控核心，协同 Xilinx Artix-7 A35T、L610 物联网模块与安卓管理终端，构成面向示范点部署的智能硬件与数据运营闭环。</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="solution.html">查看解决方案</a>
+              <a class="btn btn-secondary" href="architecture.html">查看系统架构</a>
+              <a class="btn btn-secondary" href="platform.html">查看数据平台</a>
+            </div>
+            <div class="metrics-row">
+              <div class="metric">
+                <span class="muted">示范部署对象</span>
+                <strong>社区 / 校园 / 园区</strong>
+              </div>
+              <div class="metric">
+                <span class="muted">识别机制</span>
+                <strong>颜色特征识别演示</strong>
+              </div>
+              <div class="metric">
+                <span class="muted">联网能力</span>
+                <strong>L610 IoT 接入</strong>
+              </div>
+              <div class="metric">
+                <span class="muted">管理终端</span>
+                <strong>安卓上位机</strong>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card reveal">
+            <div class="hero-figure">
+              <img src="assets/images/home-hero.svg" alt="SmartBin 智能垃圾分类系统首页主视觉">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-tag">项目简介</div>
+              <h2>从单点设备展示，升级为可运营的社区解决方案</h2>
+            </div>
+            <p>SmartBin 并非孤立的垃圾桶展示，而是围绕投放环节、设备联网、状态上报和终端管理展开的完整课程项目包装。网站以企业官网方式呈现，使答辩内容同时覆盖产品价值与工程实现。</p>
+          </div>
+          <div class="grid-3">
+            <article class="feature-card reveal">
+              <div class="feature-icon">识别</div>
+              <h3>垃圾类别识别演示</h3>
+              <p class="muted">基于颜色特征的垃圾类别识别演示系统，用于完成前端感知与投放分类决策展示。</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">协同</div>
+              <h3>分类投放联动控制</h3>
+              <p class="muted">STM32F411 负责状态调度与投放控制，FPGA 配合完成辅助并行处理与控制协同。</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">运营</div>
+              <h3>联网监测与终端管理</h3>
+              <p class="muted">通过 L610 模块进行设备数据上传，并在安卓上位机完成查看、告警与运行演示。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-layout">
+          <article class="panel reveal">
+            <div class="section-tag">核心功能</div>
+            <h2>核心功能模块</h2>
+            <ul class="spec-list">
+              <li>
+                <strong>垃圾识别</strong>
+                基于颜色特征完成类别演示判断，并触发后续投放逻辑。
+              </li>
+              <li>
+                <strong>分类投放</strong>
+                根据类别结果驱动投放机构动作，体现自动分流能力。
+              </li>
+              <li>
+                <strong>联网通信</strong>
+                设备状态、投放记录与异常信息可通过 IoT 模块上传。
+              </li>
+              <li>
+                <strong>安卓管理</strong>
+                上位机提供运行数据查看、状态监管和现场演示入口。
+              </li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <div class="section-tag">系统组成</div>
+            <h2>工程化组成概览</h2>
+            <ul class="spec-list">
+              <li>
+                <strong>STM32F411</strong>
+                负责设备主流程、接口调度、控制联动与状态管理。
+              </li>
+              <li>
+                <strong>Xilinx Artix-7 A35T</strong>
+                提供并行逻辑支持与硬件协同，增强系统技术完整性。
+              </li>
+              <li>
+                <strong>L610 物联网模块</strong>
+                完成设备侧联网接入，支撑状态上传与远端查看。
+              </li>
+              <li>
+                <strong>安卓上位机</strong>
+                作为管理终端承载设备列表、统计信息与演示交互。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-tag">应用价值</div>
+              <h2>面向社区运营的展示价值</h2>
+            </div>
+            <p>在课程答辩场景下，页面不仅展示设备功能，还强调部署场景、管理角色和数据闭环，使项目更接近真实行业方案。</p>
+          </div>
+          <div class="grid-4">
+            <article class="story-card reveal">
+              <h3>降低人工引导压力</h3>
+              <p class="muted">在社区和园区高频投放点，以设备演示减轻现场口头引导依赖。</p>
+            </article>
+            <article class="story-card reveal">
+              <h3>提升示范点规范性</h3>
+              <p class="muted">统一投放流程与状态记录，便于示范点建设与教学展示。</p>
+            </article>
+            <article class="story-card reveal">
+              <h3>形成联网可视化能力</h3>
+              <p class="muted">管理端可查看在线状态、分类表现和典型告警，增强系统可信度。</p>
+            </article>
+            <article class="story-card reveal">
+              <h3>支撑合作沟通</h3>
+              <p class="muted">网站形成产品介绍、技术结构、数据看板和联系入口的完整闭环。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="workflow">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <div class="section-tag">工作流程</div>
+              <h2>典型工作流程概览</h2>
+            </div>
+            <p>从投放触发到管理端展示，页面将核心业务过程拆解为清晰的 4 个阶段，方便答辩说明。</p>
+          </div>
+          <div class="process-grid">
+            <article class="process-step reveal">
+              <span class="step-index">01</span>
+              <h3>用户投放</h3>
+              <p class="muted">用户接近终端并完成投放动作，设备进入识别流程。</p>
+            </article>
+            <article class="process-step reveal">
+              <span class="step-index">02</span>
+              <h3>类别识别</h3>
+              <p class="muted">系统依据颜色特征完成垃圾类别识别演示，并下发控制策略。</p>
+            </article>
+            <article class="process-step reveal">
+              <span class="step-index">03</span>
+              <h3>分类执行</h3>
+              <p class="muted">主控与 FPGA 协同完成机构动作与状态采集，同时生成记录。</p>
+            </article>
+            <article class="process-step reveal">
+              <span class="step-index">04</span>
+              <h3>数据上报</h3>
+              <p class="muted">通过 L610 上传运行信息，安卓管理终端用于查看数据与异常。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-card">
+          <div>
+            <h3>绿智分类科技</h3>
+            <p>以智能硬件终端、设备联网和社区运营展示为核心，构建适合作业答辩与方案演示的 SmartBin 社区智能垃圾分类系统。</p>
+          </div>
+          <div>
+            <div class="footer-links">
+              <a href="solution.html">解决方案</a>
+              <a href="architecture.html">系统架构</a>
+              <a href="platform.html">数据平台</a>
+              <a href="contact.html">联系我们</a>
+            </div>
+            <p>© 2026 绿智分类科技 · SmartBin Demo Site</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

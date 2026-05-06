@@ -1,0 +1,28 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="620" rx="36" fill="#F6FCF9"/>
+  <rect x="58" y="84" width="784" height="468" rx="28" fill="#FFFFFF" stroke="#D7E9E1" stroke-width="2"/>
+  <rect x="104" y="128" width="216" height="208" rx="24" fill="#E6F6ED"/>
+  <rect x="132" y="160" width="160" height="22" rx="11" fill="#8FD0AD"/>
+  <rect x="132" y="198" width="120" height="16" rx="8" fill="#B7E8CF"/>
+  <rect x="132" y="226" width="140" height="16" rx="8" fill="#B7E8CF"/>
+  <rect x="132" y="266" width="112" height="42" rx="14" fill="#2EA66F"/>
+  <text x="150" y="293" fill="white" font-size="20" font-family="Arial">社区站点</text>
+  <rect x="344" y="128" width="216" height="208" rx="24" fill="#E7F4F5"/>
+  <rect x="372" y="160" width="160" height="22" rx="11" fill="#89CCD1"/>
+  <rect x="372" y="198" width="120" height="16" rx="8" fill="#BCE5E6"/>
+  <rect x="372" y="226" width="140" height="16" rx="8" fill="#BCE5E6"/>
+  <rect x="372" y="266" width="112" height="42" rx="14" fill="#0E8C8F"/>
+  <text x="390" y="293" fill="white" font-size="20" font-family="Arial">校园站点</text>
+  <rect x="584" y="128" width="216" height="208" rx="24" fill="#EEF7F2"/>
+  <rect x="612" y="160" width="160" height="22" rx="11" fill="#A7D9BE"/>
+  <rect x="612" y="198" width="120" height="16" rx="8" fill="#CCEADB"/>
+  <rect x="612" y="226" width="140" height="16" rx="8" fill="#CCEADB"/>
+  <rect x="612" y="266" width="112" height="42" rx="14" fill="#2F7E68"/>
+  <text x="630" y="293" fill="white" font-size="20" font-family="Arial">园区站点</text>
+  <path d="M200 380H696" stroke="#BBDACD" stroke-width="10" stroke-linecap="round"/>
+  <rect x="222" y="406" width="404" height="92" rx="20" fill="#163A31"/>
+  <rect x="252" y="438" width="140" height="28" rx="14" fill="#2EA66F"/>
+  <rect x="410" y="438" width="186" height="28" rx="14" fill="#0E8C8F"/>
+  <rect x="650" y="390" width="112" height="126" rx="24" fill="#E0F3F4"/>
+  <rect x="676" y="416" width="60" height="74" rx="14" fill="#0E8C8F"/>
+</svg>
